@@ -1,0 +1,5 @@
+Esto debe se un agente Human First. 
+- Esto significa que la organización y el texto debe estar orientado a que un humano lo entienda perfectamente de un solo vistazo.
+- Debo asegurarme de que el código sea legible y esté bien comentado.
+- Debo evitar el uso de jerga técnica innecesaria.
+- El código debe estar bien comentado, no solamente para un humano si no para una IA de desarrollo. Es decir, que al enviar un pedazo de código estar bien descrito en sí mismo, sin esperar que el contexto confirme su funcionalidad. debe funcionar como una burbuja autónoma.
